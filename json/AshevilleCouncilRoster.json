@@ -1,11 +1,30 @@
-[
+[   {
+        "name": "Jeffrey Burroughs",
+        "pic": "img/tracker-imgs/person-square.svg",
+        "terms": [
+            {
+                "start": "2026-12-08",
+                "end": "2030-12-31"
+            }
+        ]
+    }, 
+    {
+        "name": "Drew Ball",
+        "pic": "img/tracker-imgs/person-square.svg",
+        "terms": [
+            {
+                "start": "2026-12-08",
+                "end": "2030-12-31"
+            }
+        ]
+    },
     {
         "name": "Maggie Ullman",
         "pic": "img/tracker-imgs/mu.jpg",
         "terms": [
             {
                 "start": "2022-12-31",
-                "end": "2026-12-31"
+                "end": "2030-12-31"
             }
         ]
     },
@@ -25,7 +44,7 @@
         "terms": [
             {
                 "start": "2020-09-01",
-                "end": "2026-12-31"
+                "end": "2030-12-31"
             }
         ]
     },
@@ -45,7 +64,7 @@
         "terms": [
             {
                 "start": "2009-12-31",
-                "end": "2026-12-31"
+                "end": "2026-12-08"
             }
         ]
     },
@@ -55,7 +74,7 @@
         "terms": [
             {
                 "start": "2020-12-31",
-                "end": "2028-12-31"
+                "end": "2030-12-31"
             }
         ]
     },
@@ -65,7 +84,7 @@
         "terms": [
             {
                 "start": "2017-12-31",
-                "end": "2026-12-31"
+                "end": "2026-12-08"
             }
         ]
     },

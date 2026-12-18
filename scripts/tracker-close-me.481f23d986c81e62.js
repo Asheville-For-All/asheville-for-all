@@ -1,0 +1,1 @@
+function closeMe(s){let e;$(s).is("dialog")?e=$(s):e=$(s).closest("dialog"),e.get(0).requestClose?e.get(0).requestClose():e.get(0).close()}

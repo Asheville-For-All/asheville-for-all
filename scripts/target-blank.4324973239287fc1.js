@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",function(){for(var t=document.links,n=0,e=t.length;n<e;n++)t[n].hostname!=window.location.hostname&&(t[n].target="_blank")});
